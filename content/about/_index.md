@@ -21,7 +21,6 @@ description: "扼要记录"
 ## 联系方式
 
 - GitHub: [luckyme258](https://github.com/luckyme258)
-- Email: luckyme258@users.noreply.github.com
 
 ## 建站工具
 
